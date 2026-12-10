@@ -11,3 +11,12 @@
     <img src="https://ghfind.com/api/card/mini/omentwwnmfm?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
   </picture>
 </a>
+
+
+### VHM maintainer signing key
+
+Vaultwarden Hardening Manager uses a dedicated Ed25519 SSH key for maintainer commits from v0.7.1 onward.
+
+Fingerprint: `SHA256:1EniG6dNmegDkhCKvgXmL3uZWLN/YsqWJD2Ei4cUQEE`
+
+Public key and verification instructions: https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager/blob/main/docs/维护者签名.md
