@@ -20,3 +20,15 @@ Vaultwarden Hardening Manager uses a dedicated Ed25519 SSH key for maintainer co
 Fingerprint: `SHA256:1EniG6dNmegDkhCKvgXmL3uZWLN/YsqWJD2Ei4cUQEE`
 
 Public key and verification instructions: https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager/blob/main/docs/维护者签名.md
+
+### VBM maintainer signing key
+
+Vaultwarden Backup Manager uses a dedicated Ed25519 SSH key for maintainer commits and release tags from v1.8.0 onward.
+
+The SHA256 fingerprint is `SHA256:pgeB7ayCw3Mif6QpGQXpXcf6YOfE2LcXbT9YSiVzMDs`.
+
+```text
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDlWOYkhxUOm1p7j1/xoBx8OyIa3msFjIKw5/fKvf2Ef OmenTwwnmfm vaultwarden-backup-manager code signing 2026-12-11
+```
+
+Verification and migration instructions are available in [the maintainer signing guide](https://github.com/OmenTwwnmfm/vaultwarden-backup-manager/blob/main/docs/%E7%BB%B4%E6%8A%A4%E8%80%85%E7%AD%BE%E5%90%8D.md).
