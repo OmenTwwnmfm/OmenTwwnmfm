@@ -1,5 +1,10 @@
 # **你好！这里是 OmenTwwnmfm！👋**
 
+## 项目
+
+- [vaultwarden-backup-manager](https://github.com/OmenTwwnmfm/vaultwarden-backup-manager) — Vaultwarden 备份/恢复管理器：加密快照、签名校验、GitHub + WebDAV 双目标、签名自更新。支持 1Panel / Docker Compose / Docker Run 部署。
+- [vaultwarden-hardening-manager](https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager) — Vaultwarden 所在主机的安全加固管理器：SSH/PAM/防火墙加固、变更确认与自动回滚、签名自更新。
+
 <a href="https://ghfind.com/u/omentwwnmfm?ref=badge">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/omentwwnmfm?theme=dark&lang=zh" />
