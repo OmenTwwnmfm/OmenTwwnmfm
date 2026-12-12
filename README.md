@@ -20,7 +20,7 @@
 
 ### VBM（Vaultwarden Backup Manager）
 
-自 v1.8.0 起，维护者提交和正式版本标签均使用专用密钥签名，用于验证项目代码与发布版本的维护者身份和完整性。
+该项目维护者提交和正式版本标签均使用专用密钥签名，用于验证项目代码与发布版本的维护者身份和完整性。
 
 公钥指纹：`SHA256:pgeB7ayCw3Mif6QpGQXpXcf6YOfE2LcXbT9YSiVzMDs`
 
@@ -33,7 +33,7 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDlWOYkhxUOm1p7j1/xoBx8OyIa3msFjIKw5/fKvf2Ef
 
 ### VHM（Vaultwarden Hardening Manager）
 
-自 v0.7.1 起，维护者提交和正式版本标签均使用专用密钥签名，用于验证项目代码的维护者身份和完整性。
+该项目维护者提交和正式版本标签均使用专用密钥签名，用于验证项目代码的维护者身份和完整性。
 
 公钥指纹：`SHA256:1EniG6dNmegDkhCKvgXmL3uZWLN/YsqWJD2Ei4cUQEE` 
 
