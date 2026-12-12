@@ -1,7 +1,7 @@
 # **你好！这里是 OmenTwwnmfm！👋**
 
 ## 项目
-
+两个项目都是围绕 [Vaultwarden](https://github.com/dani-garcia/vaultwarden)（自托管的 Bitwarden 兼容密码管理器）的运维工具，非官方项目，与上游无隶属关系。
 - [vaultwarden-backup-manager](https://github.com/OmenTwwnmfm/vaultwarden-backup-manager) — Vaultwarden 备份/恢复管理器：加密快照、签名校验、GitHub + WebDAV 双目标、签名自更新。支持 1Panel / Docker Compose / Docker Run 部署。
 - [vaultwarden-hardening-manager](https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager) — Vaultwarden 所在主机的安全加固管理器：SSH/PAM/防火墙加固、变更确认与自动回滚、签名自更新。
 
