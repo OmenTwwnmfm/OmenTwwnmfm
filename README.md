@@ -22,8 +22,12 @@
 
 自 v1.8.0 起，维护者提交和正式版本标签均使用专用密钥签名，用于验证项目代码与发布版本的维护者身份和完整性。
 
-公钥指纹：`SHA256:pgeB7ayCw3Mif6QpGQXpXcf6YOfE2LcXbT9YSiVzMDs` 
-公钥：`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDlWOYkhxUOm1p7j1/xoBx8OyIa3msFjIKw5/fKvf2Ef OmenTwwnmfm vaultwarden-backup-manager code signing 2026-12-11`
+公钥指纹：`SHA256:pgeB7ayCw3Mif6QpGQXpXcf6YOfE2LcXbT9YSiVzMDs`
+
+公钥：
+​```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDlWOYkhxUOm1p7j1/xoBx8OyIa3msFjIKw5/fKvf2Ef OmenTwwnmfm vaultwarden-backup-manager code signing 2026-12-11
+​```
 
 首次从旧版迁移时，先核对指纹，再按指南安装可信公钥；配置完成后，可通过 VBM 主菜单 [22] 验签更新。详见[验证与迁移步骤](https://github.com/OmenTwwnmfm/vaultwarden-backup-manager/blob/main/docs/维护者签名.md)。
 
@@ -32,7 +36,10 @@
 自 v0.7.1 起，维护者提交和正式版本标签均使用专用密钥签名，用于验证项目代码的维护者身份和完整性。
 
 公钥指纹：`SHA256:1EniG6dNmegDkhCKvgXmL3uZWLN/YsqWJD2Ei4cUQEE` 
-公钥：`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB2HhYq5pPL8jQlHACPILE5HjRlDJfgPTA4IUUFBvzfi vhm-maintainer-2026-12-09`
+公钥：
+​```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB2HhYq5pPL8jQlHACPILE5HjRlDJfgPTA4IUUFBvzfi OmenTwwnmfm vaultwarden-hardening-manager code signing 2026-12-09
+​```
 
 安装或更新时，先核对指纹，再按项目文档配置可信公钥并验证签名。详见[公钥与验证步骤](https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager/blob/main/docs/维护者签名.md)。
 
