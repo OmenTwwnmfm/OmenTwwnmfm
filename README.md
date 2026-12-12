@@ -36,6 +36,7 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDlWOYkhxUOm1p7j1/xoBx8OyIa3msFjIKw5/fKvf2Ef
 自 v0.7.1 起，维护者提交和正式版本标签均使用专用密钥签名，用于验证项目代码的维护者身份和完整性。
 
 公钥指纹：`SHA256:1EniG6dNmegDkhCKvgXmL3uZWLN/YsqWJD2Ei4cUQEE` 
+
 公钥：
 ​```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB2HhYq5pPL8jQlHACPILE5HjRlDJfgPTA4IUUFBvzfi OmenTwwnmfm vaultwarden-hardening-manager code signing 2026-12-09
