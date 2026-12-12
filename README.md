@@ -1,9 +1,4 @@
-# **你好！👋**
-
-## **✨ 这里是 OmenTwwnmfm！✨**
-
-### **个人博客**
-### **https://www.omentwwnmfm.top/**
+# **你好！这里是 OmenTwwnmfm！👋**
 
 <a href="https://ghfind.com/u/omentwwnmfm?ref=badge">
   <picture>
