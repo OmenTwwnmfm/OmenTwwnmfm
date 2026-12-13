@@ -17,7 +17,9 @@
 
 各项目使用不同的**专用 Ed25519 SSH** 密钥签署维护者提交和正式版本标签，钥匙互不通用，用于验证项目代码与发布版本的维护者身份和完整性；启用签名更新前，请按项目核对这里与项目文档中的公钥指纹，两处一致再安装可信公钥。
 
-### VBM（Vaultwarden Backup Manager）
+### VBM 维护者签名公钥
+
+Vaultwarden Backup Manager 使用以下专用签名公钥。
 
 公钥指纹：`SHA256:pgeB7ayCw3Mif6QpGQXpXcf6YOfE2LcXbT9YSiVzMDs`
 
@@ -28,7 +30,9 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDlWOYkhxUOm1p7j1/xoBx8OyIa3msFjIKw5/fKvf2Ef
 
 安装或更新时，先核对指纹，再按项目文档配置可信公钥并验证签名。详见[验证与迁移步骤](https://github.com/OmenTwwnmfm/vaultwarden-backup-manager/blob/main/docs/维护者签名.md)。
 
-### VHM（Vaultwarden Hardening Manager）
+### VHM 维护者签名公钥
+
+Vaultwarden Hardening Manager 使用以下专用签名公钥。
 
 公钥指纹：`SHA256:1EniG6dNmegDkhCKvgXmL3uZWLN/YsqWJD2Ei4cUQEE` 
 
