@@ -3,7 +3,7 @@
 ## 项目
 - [vaultwarden-backup-manager](https://github.com/OmenTwwnmfm/vaultwarden-backup-manager) — Vaultwarden 备份/恢复管理器（命令 `vbm`）：加密快照、签名校验、GitHub + WebDAV 双目标、签名自更新。支持 1Panel / Docker Compose / Docker Run 部署。
 - [vaultwarden-hardening-manager](https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager) — Vaultwarden 所在主机的安全加固管理器（命令 `vhm`）：SSH/PAM/防火墙加固、变更确认与自动回滚、签名自更新。
-- [tailscale-vps-manager](https://github.com/OmenTwwnmfm/tailscale-vps-manager) — VPS 零公网入站管理器（命令 `tvm`）：Tailscale 管理面、Cloudflare Tunnel 公开应用、带确认与自动回滚的锁网流程；当前为 experimental 预发布，签名自更新尚未启用。
+- [tailscale-vps-manager](https://github.com/OmenTwwnmfm/tailscale-vps-manager) — VPS 零公网入站管理器（命令 `tvm`）：Tailscale 管理面、Cloudflare Tunnel 公开应用、带确认与自动回滚的锁网流程。
 
 <a href="https://ghfind.com/u/omentwwnmfm?ref=badge">
   <picture>
