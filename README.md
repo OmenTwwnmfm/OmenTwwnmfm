@@ -44,7 +44,6 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB2HhYq5pPL8jQlHACPILE5HjRlDJfgPTA4IUUFBvzfi
 
 安装或更新时，先核对指纹，再按项目文档配置可信公钥并验证签名。详见[公钥与验证步骤](https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager/blob/main/docs/维护者签名.md)。
 
-<a id="tvm-maintainer-signing-key"></a>
 
 ### TVM 维护者签名公钥
 
