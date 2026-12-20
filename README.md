@@ -52,8 +52,8 @@ Tailscale VPS Manager 使用以下专用签名公钥。
 公钥指纹：`SHA256:SsXM5w5ceggTS2jIItprVFrhQS1RmnO5L0xzSlDmoc8`
 
 公钥：
-```
+​```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL05OqbXWnQrGD6ORaR2spqA8Sa55TuQTzm9N+M9AOsE OmenTwwnmfm tailscale-vps-manager code signing 2026-12-13
-```
+​```
 
 安装或更新时，先核对指纹，再按项目文档配置可信公钥并验证签名。详见[公钥与验证步骤](https://github.com/OmenTwwnmfm/tailscale-vps-manager/blob/main/docs/维护者签名.md)。
