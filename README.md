@@ -3,6 +3,7 @@
 ## 项目
 - [vaultwarden-backup-manager](https://github.com/OmenTwwnmfm/vaultwarden-backup-manager) — Vaultwarden 备份/恢复管理器：加密快照、签名校验、GitHub + WebDAV 双目标、签名自更新。支持 1Panel / Docker Compose / Docker Run 部署。
 - [vaultwarden-hardening-manager](https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager) — Vaultwarden 所在主机的安全加固管理器：SSH/PAM/防火墙加固、变更确认与自动回滚、签名自更新。
+- [tailscale-vps-manager](https://github.com/OmenTwwnmfm/tailscale-vps-manager) — VPS 零公网入站管理器（命令 `tvm`）：Tailscale 管理面、Cloudflare Tunnel 公开应用、带确认与自动回滚的锁网流程；当前为 experimental 预发布，签名自更新尚未启用。
 
 <a href="https://ghfind.com/u/omentwwnmfm?ref=badge">
   <picture>
@@ -42,3 +43,18 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB2HhYq5pPL8jQlHACPILE5HjRlDJfgPTA4IUUFBvzfi
 ​```
 
 安装或更新时，先核对指纹，再按项目文档配置可信公钥并验证签名。详见[公钥与验证步骤](https://github.com/OmenTwwnmfm/vaultwarden-hardening-manager/blob/main/docs/维护者签名.md)。
+
+<a id="tvm-maintainer-signing-key"></a>
+
+### TVM 维护者签名公钥
+
+Tailscale VPS Manager 使用以下专用签名公钥，与 VBM、VHM 的钥匙互不通用。
+
+公钥指纹：`SHA256:SsXM5w5ceggTS2jIItprVFrhQS1RmnO5L0xzSlDmoc8`
+
+公钥：
+```text
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL05OqbXWnQrGD6ORaR2spqA8Sa55TuQTzm9N+M9AOsE OmenTwwnmfm tailscale-vps-manager code signing 2026-12-13
+```
+
+安装可信公钥前，先与项目仓库公布的指纹逐字核对，再按[公钥与验证步骤](https://github.com/OmenTwwnmfm/tailscale-vps-manager/blob/main/docs/维护者签名.md)验证签名。公钥在此公布不代表 GitHub 账户已注册 Signing Key，也不代表正式版本已发布或签名自更新已启用；当前 TVM 的签名自更新仍未启用。
